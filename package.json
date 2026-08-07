@@ -1,0 +1,8 @@
+{
+  "name": "accredian-enterprise-clone-root",
+  "private": true,
+  "scripts": {
+    "build": "npm install --prefix accredian-enterprise-clone && npm run build --prefix accredian-enterprise-clone",
+    "start": "npm run start --prefix accredian-enterprise-clone"
+  }
+}
